@@ -1,0 +1,212 @@
+{
+  "outlets": [
+    {
+      "code": "SA",
+      "name": "Sarnia Tea Center Outlet"
+    },
+    {
+      "code": "DW",
+      "name": "Dickwella Tea Center Outlet"
+    }
+  ],
+  "products": [
+    {
+      "code": "BOPF-500G",
+      "name": "BOPF Tea 500g",
+      "unit": "Packet",
+      "issuePrice": 600
+    },
+    {
+      "code": "DUST1-500G",
+      "name": "DUST 1 Tea 500g",
+      "unit": "Packet",
+      "issuePrice": 550
+    }
+  ],
+  "invoices": [
+    {
+      "invoiceNo": "INV26-TC01-0001",
+      "yearCode": "2026",
+      "customerCode": "CUST-001",
+      "whatsappNumber": "",
+      "teaOutletCode": "TC-01",
+      "paymentType": "Cash",
+      "items": [
+        {
+          "productCode": "BOPF-500G",
+          "productName": "BOPF Tea 500g",
+          "price": 600,
+          "quantity": 10,
+          "discountValue": 0,
+          "productValue": 6000,
+          "expiryDate": "2026-12-13",
+          "batchNo": "2026/NO/03"
+        }
+      ],
+      "totalAmount": 6000,
+      "totalDiscount": 0,
+      "createdAt": "2026-11-26T09:05:40.216Z"
+    },
+    {
+      "invoiceNo": "INV26-SA-0004",
+      "yearCode": "2026",
+      "customerCode": "CUST-001",
+      "whatsappNumber": "",
+      "teaOutletCode": "SA",
+      "paymentType": "Cash",
+      "items": [
+        {
+          "productCode": "BOPF-500G",
+          "productName": "BOPF Tea 500g",
+          "price": 750,
+          "quantity": 1,
+          "discountValue": 0,
+          "productValue": 750,
+          "expiryDate": "2027-11-14",
+          "batchNo": "2026/NO/05"
+        }
+      ],
+      "totalAmount": 750,
+      "totalDiscount": 0,
+      "createdAt": "2026-11-26T04:35:28.733Z"
+    },
+    {
+      "invoiceNo": "INV26-SA-0003",
+      "yearCode": "2026",
+      "customerCode": "CUST-001",
+      "whatsappNumber": "0776730120",
+      "teaOutletCode": "SA",
+      "paymentType": "Bank Transfer",
+      "items": [
+        {
+          "productCode": "BOPF-500G",
+          "productName": "BOPF Tea 500g",
+          "price": 750,
+          "quantity": 1,
+          "discountValue": 0,
+          "productValue": 750,
+          "expiryDate": "2027-11-14",
+          "batchNo": "2026/NO/05"
+        }
+      ],
+      "totalAmount": 750,
+      "totalDiscount": 0,
+      "createdAt": "2026-11-26T04:33:48.178Z"
+    }
+  ],
+  "grns": [
+    {
+      "grnNo": "GRN26-SA-0005",
+      "invoiceNo": "1068",
+      "yearCode": "2026",
+      "grnDate": "2026-11-26",
+      "teaOutletCode": "SA",
+      "items": [
+        {
+          "productCode": "DUST1-500G",
+          "productName": "DUST 1 Tea 500g",
+          "unit": "Packet",
+          "price": 475,
+          "quantity": 150,
+          "totalCost": 71250,
+          "batchNo": "2026/NO/06",
+          "expiryDate": "2027-11-26",
+          "issuePrice": 550
+        }
+      ],
+      "totalAmount": 71250,
+      "totalQuantity": 150,
+      "createdAt": "2026-11-26T08:05:10.944Z",
+      "productCode": "DUST1-500G",
+      "price": 475,
+      "quantity": 150,
+      "batchNo": "2026/NO/06",
+      "expiryDate": "2027-11-26",
+      "issuePrice": 550
+    },
+    {
+      "grnNo": "GRN26-DW-0001",
+      "yearCode": "2026",
+      "grnDate": "2026-11-15",
+      "productCode": "BOPF-500G",
+      "teaOutletCode": "DW",
+      "price": 450,
+      "quantity": 10,
+      "expiryDate": "2027-11-14",
+      "batchNo": "2026/NO/07",
+      "createdAt": "2026-11-15T02:21:42.353Z"
+    },
+    {
+      "grnNo": "GRN26-TC01-0003",
+      "yearCode": "2026",
+      "grnDate": "2026-11-13",
+      "productCode": "BOPF-500G",
+      "teaOutletCode": "TC-01",
+      "price": 450,
+      "quantity": 10,
+      "expiryDate": "2027-11-15",
+      "batchNo": "2026/NO/04",
+      "createdAt": "2026-11-13T13:36:44.887Z"
+    },
+    {
+      "grnNo": "GRN26-TC01-0002",
+      "yearCode": "2026",
+      "productCode": "DUST1-500G",
+      "teaOutletCode": "TC-01",
+      "price": 500,
+      "quantity": 10,
+      "expiryDate": "2027-11-13",
+      "batchNo": "2026/NO/04",
+      "createdAt": "2026-11-13T04:23:58.571Z"
+    },
+    {
+      "grnNo": "GRN26-TC01-0001",
+      "yearCode": "2026",
+      "productCode": "BOPF-500G",
+      "teaOutletCode": "TC-01",
+      "price": 450,
+      "quantity": 10,
+      "expiryDate": "2027-11-13",
+      "batchNo": "2026/NO/03",
+      "createdAt": "2026-11-13T04:22:55.871Z"
+    }
+  ],
+  "settings": {
+    "shopName": "CEYLON TEA CENTER",
+    "address": "No. 45, Tea Garden Road, Kandy",
+    "phone": "077-1234567",
+    "googleSheetWebhookUrl": "",
+    "grnIssuePrices": {
+      "GRN26-SA-0003___SA___BOPF-500G___2026/NO/0": 6500,
+      "GRN26-DW-0001___DW___BOPF-500G___2026/NO/07": 550,
+      "GRN26-SA-0002___SA___DUST1-500G___2026/NO/05": 550,
+      "GRN26-SA-0001___SA___BOPF-500G___2026/NO/05": 750,
+      "GRN26-SA-0004___SA___BOPF-500G___2026/NO/09": 690,
+      "GRN26-SA-0005___SA___DUST1-500G___2026/NO/06": 550
+    },
+    "batchIssuePrices": {},
+    "grnCostPrices": {
+      "GRN26-SA-0002___SA___DUST1-500G___2026/NO/05": 670
+    }
+  },
+  "users": [
+    {
+      "username": "syadmin",
+      "password": "1234",
+      "role": "syadmin",
+      "name": "System Administrator"
+    },
+    {
+      "username": "admin",
+      "password": "1234",
+      "role": "admin",
+      "name": "Administrator"
+    },
+    {
+      "username": "user",
+      "password": "1234",
+      "role": "user",
+      "name": "Standard User"
+    }
+  ]
+}
